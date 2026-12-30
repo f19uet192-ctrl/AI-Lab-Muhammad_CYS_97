@@ -478,5 +478,5 @@ def main():
             print("Please type 1, 2, 3 or 4.")
 
 
-if __name__ == "__abc__":
+if __name__ == "__main__":
     main()
