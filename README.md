@@ -5,7 +5,7 @@ Lab work for the Artificial Intelligence course: Labs 04 to 11 and the mid proje
 | | |
 |---|---|
 | **Student** | Muhammad Zain |
-| **Roll number** | 2025(S)-CYS-97 |
+| **Roll number** | 2025(S)-CYS-97 (Section B) |
 | **Instructor** | Hafiz Muhammad Mubashar Imran |
 | **Semester** | 4th semester, CYS 2026 Spring |
 | **University** | University of Engineering and Technology, Lahore |
